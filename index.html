@@ -1,43 +1,806 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wissam Amarehoun | Cybersecurity Engineer</title>
-<meta name="description" content="Cybersecurity Engineer and Security Analyst at I-TRACING, Kuala Lumpur. SOC detection, incident response and cloud security. Associate of ISC² (CISSP exam passed), CSAP, CySA+, Security+, eJPT.">
-<script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wissam Amarehoun | Cybersecurity Engineeer</title>
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --cyber-dark: #0f172a; --cyber-accent: #38bdf8; }
+        body { background-color: #0f172a; color: #e2e8f0; font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(30, 41, 59, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .card-hover:hover { border-color: var(--cyber-accent); transform: translateY(-3px); transition: all 0.3s ease; cursor: pointer; }
+        .bg-gradient { background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%); }
+        .skill-tag { background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.2); color: #7dd3fc; }
+        .modal-content::-webkit-scrollbar { width: 6px; }
+        .modal-content::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+        .skill-tag { transition: all 0.2s ease; cursor: default; }
+        .skill-tag:hover { background: rgba(56, 189, 248, 0.3); transform: scale(1.05); border-color: #38bdf8; }
+    </style>
 </head>
-<body class="bg-slate-950 text-slate-200 font-sans">
-<header class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
-<a class="font-black text-xl text-sky-400" href="index.html">Wissam<span class="text-white">Portfolio</span></a>
-<nav class="space-x-5 text-xs font-bold uppercase tracking-widest">
-<a href="#experience">Experience</a><a href="#metrics">Impact</a><a href="#skills">Skills</a><a href="#certs">Certs</a><a href="index-fr.html">FR</a>
-</nav></header>
-<main class="max-w-6xl mx-auto px-6">
-<section class="py-16">
-<p class="text-sky-400 font-bold tracking-widest">KUALA LUMPUR, MALAYSIA</p>
-<h1 class="text-5xl md:text-6xl font-black text-white mt-4">Wissam Amarehoun</h1>
-<h2 class="text-2xl text-sky-400 font-bold mt-3">CYBERSECURITY ENGINEER · SECURITY ANALYST</h2>
-<p class="mt-6 max-w-3xl text-lg">Security Analyst at <strong>I-TRACING</strong> since <strong>May 2026</strong>, working in an international Blue Team (APAC) across L1–L3. I build and tune detections, investigate incidents and secure cloud and hybrid environments. International experience across Malaysia, France and Japan.</p>
-<p class="mt-4 font-semibold">Associate of ISC² (CISSP exam passed) · CompTIA CSAP · CySA+ · Security+ · INE eJPT</p>
-<div class="mt-8 space-x-4"><a class="bg-sky-500 text-white px-5 py-3 rounded-full font-bold" href="https://www.linkedin.com/in/wissam-amarehoun">LinkedIn</a><a class="border border-sky-400 text-sky-300 px-5 py-3 rounded-full font-bold" href="https://github.com/wissam-amarehoun">GitHub</a></div>
+<body>
+
+    <nav class="fixed w-full z-50 glass px-6 py-4 border-b border-white/5">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+        <span class="text-xl font-black tracking-tighter text-sky-400">Wissam<span class="text-white">Portfolio</span></span>
+        
+        <div class="hidden md:flex space-x-5 lg:space-x-8 text-[10px] font-black uppercase tracking-[0.2em] items-center">
+            <a href="#about" class="hover:text-sky-400 transition text-white">Profile</a>
+            <a href="#experience" class="hover:text-sky-400 transition text-white">Experience</a>
+            <a href="#education" class="hover:text-sky-400 transition text-white">Education</a>
+            <a href="#projects" class="hover:text-sky-400 transition text-white">Projects</a>
+            <a href="#skills" class="hover:text-sky-400 transition text-white">Skills</a>
+            <a href="#languages" class="hover:text-sky-400 transition text-white">Languages</a>
+            <a href="#certs" class="hover:text-sky-400 transition text-white">Certs</a>
+
+            <div class="flex items-center ml-4 border-l border-white/10 pl-4 gap-3">
+                <span class="text-sky-500 font-bold">EN</span>
+                <a href="index-fr.html" class="text-slate-500 hover:text-white transition text-[9px]">FR</a>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <a href="index-fr.html" class="md:hidden text-sky-400 text-[10px] font-bold border border-sky-400/30 px-2 py-1 rounded">FR</a>
+            <a href="mailto:wissam.amarehoun@efrei.net" class="bg-gradient px-6 py-2 rounded-full text-[10px] font-bold shadow-lg shadow-sky-500/20 uppercase">Contact</a>
+        </div>
+    </div>
+</nav>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<section id="about" class="pt-24 pb-4 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-16" style="font-family: 'Inter', sans-serif;">
+        
+        <div class="relative shrink-0">
+    <div class="absolute inset-0 bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full blur-2xl opacity-20 animate-pulse"></div>
+    
+    <div class="relative w-48 h-48 md:w-64 md:h-64 rounded-2xl overflow-hidden border border-white/10 shadow-2xl z-10">
+        <img src="wissam.png" alt="Wissam Amarehoun" class="w-full h-full object-cover">
+    </div>
+      </div>
+
+        <div class="flex-1 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-2 tracking-tighter text-white">
+                Wissam Amarehoun
+            </h1>
+            
+            <h2 class="text-lg md:text-xl text-sky-400 font-semibold mb-6 uppercase tracking-[0.15em]">
+                Cybersecurity Engineer / SOC Analyst
+            </h2>
+
+            <div class="max-w-[700px]">
+                <p class="text-[18px] text-slate-300 leading-[1.6] font-normal tracking-tight">
+                    Cybersecurity Engineer with international experience (<span class="text-white font-semibold">France, Malaysia, Japan</span>). 
+                    Certified <span class="text-white font-semibold">Security+ and CySA+</span>, specialized in SOC operations, 
+                    threat hunting (<span class="text-white font-semibold">MITRE ATT&CK</span>), incident response, and pentesting. 
+                    Skilled in SIEM, EDR/XDR, and securing critical infrastructures with hands-on, results-driven expertise.
+                </p>
+            </div>
+
+            <div class="mt-10 flex flex-wrap justify-center md:justify-start gap-6 items-center border-t border-white/5 pt-8">
+                <div class="flex items-center gap-2 text-slate-500">
+                    <i class="fas fa-location-dot text-sky-500/50"></i>
+                    <span class="text-[11px] font-bold uppercase tracking-widest">Paris, France</span>
+                </div>
+                
+                <a href="https://www.linkedin.com/in/wissam-amarehoun/" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   class="flex items-center gap-2 text-slate-400 hover:text-sky-400 transition-all duration-300 group">
+                    <i class="fab fa-linkedin text-lg"></i>
+                    <span class="text-[11px] font-bold uppercase tracking-widest group-hover:translate-x-1 transition-transform">LinkedIn Profile</span>
+                </a>
+
+                <a href="mailto:wissam.amarehoun@efrei.net" class="flex items-center gap-2 text-slate-400 hover:text-sky-400 transition-all duration-300 group">
+                    <i class="fas fa-envelope text-lg"></i>
+                    <span class="text-[11px] font-bold uppercase tracking-widest group-hover:translate-x-1 transition-transform">Contact</span>
+                </a>
+            </div>
+        </div>
+    </div>
 </section>
-<section id="metrics" class="grid md:grid-cols-3 gap-5 py-10">
-<div class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><p class="text-4xl font-black text-sky-400">50+</p><p class="mt-2">client environments monitored in a multi-client SOC</p></div>
-<div class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><p class="text-4xl font-black text-sky-400">40+</p><p class="mt-2">detection rules designed and tuned across SIEM, EDR and XDR</p></div>
-<div class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><p class="text-4xl font-black text-sky-400">~50%</p><p class="mt-2">alert-noise reduction through detection tuning</p></div>
+
+    <section id="experience" class="pt-16 pb-8 bg-slate-900/50 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter"><span class="h-1 w-8 bg-sky-500"></span>Professional Experience</h3>
+            
+            <div class="grid gap-6">
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-l-sky-500" onclick="openModal('expADP')">
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <h4 class="text-xl font-black text-white uppercase italic">SOC Analyst - @Groupe ADP (Paris Airport)</h4>
+                        <span class="text-sky-400 font-mono text-sm">2025 (France, Paris)</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Monitored and investigated security events across enterprise systems (L1/L2/L3 SOC), utilizing SIEM (LogPoint) and EDR (TEHTRIS) tools. Coordinated incident response, threat hunting, and security reporting for critical infrastructure.</p>
+                    <span class="text-[10px] font-black text-sky-400 uppercase tracking-widest bg-sky-500/10 px-3 py-1 rounded-full">View Details →</span>
+                </div>
+
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-l-indigo-500" onclick="openModal('expJapan')">
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <h4 class="text-xl font-black text-white uppercase italic">Cyber Research Engineer - @NITech</h4>
+                        <span class="text-sky-400 font-mono text-sm">2024 - 2025 (Japan, Nagoya)</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Designed and implemented IDS/IPS solutions for distributed systems. Analyzed network traffic, detected anomalous behaviors, and automated threat prevention mechanisms while minimizing false positives.</p>
+                    <span class="text-[10px] font-black text-sky-400 uppercase tracking-widest bg-sky-500/10 px-3 py-1 rounded-full">View Details →</span>
+                </div>
+
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-l-purple-500" onclick="openModal('expMalaysia')">
+                    <div class="flex flex-col md:flex-row justify-between mb-4">
+                        <h4 class="text-xl font-black text-white uppercase italic">Pentester - @APU FSeC</h4>
+                        <span class="text-sky-400 font-mono text-sm">2023 - 2024 (Malaysia, Kuala Lumpur)</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Conducted web application penetration tests, identifying vulnerabilities such as XSS, SQLi, and LFI. Delivered detailed assessments, attack surface analyses, and remediation recommendations to clients.</p>
+                    <span class="text-[10px] font-black text-sky-400 uppercase tracking-widest bg-sky-500/10 px-3 py-1 rounded-full">View Details →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="pt-16 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter text-white">
+            <span class="h-1 w-8 bg-indigo-500"></span>Academic Background
+        </h3>
+
+        <div class="relative space-y-8 before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-indigo-500 before:via-slate-800 before:to-transparent">
+
+            <div class="relative flex items-center justify-start md:justify-normal md:odd:flex-row-reverse group">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-indigo-500 bg-[#0f172a] text-indigo-400 shadow-[0_0_15px_rgba(99,102,241,0.5)] absolute left-0 md:left-1/2 md:-translate-x-1/2 z-10">
+                    <i class="fas fa-shield-halved text-xs"></i>
+                </div>
+                
+                <div class="ml-12 md:ml-0 w-full md:w-[45%] glass p-5 md:p-6 rounded-3xl border-t-2 border-t-indigo-500 transition-all duration-300 hover:translate-y-[-5px]">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2 gap-2">
+                        <span class="text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full uppercase">2022 — 2025</span>
+                        <span class="text-[10px] md:text-xs font-bold text-slate-500 italic">Graduated with Honors • GPA 3.8/4</span>
+                    </div>
+                    <h4 class="text-lg md:text-xl font-black text-white italic uppercase tracking-tight mb-1">Master of Engineering • Cyber</h4>
+                    <p class="text-sky-400 font-bold text-xs md:text-sm mb-4 uppercase tracking-widest">EFREI Paris | Panthéon-Assas</p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="bg-indigo-500/10 text-[8px] md:text-[9px] text-indigo-300 px-2 py-0.5 rounded border border-indigo-500/20 uppercase font-bold tracking-tighter">Offensive Sec</span>
+                        <span class="bg-indigo-500/10 text-[8px] md:text-[9px] text-indigo-300 px-2 py-0.5 rounded border border-indigo-500/20 uppercase font-bold tracking-tighter">Net Defense</span>
+                        <span class="bg-indigo-500/10 text-[8px] md:text-[9px] text-indigo-300 px-2 py-0.5 rounded border border-indigo-500/20 uppercase font-bold tracking-tighter">GRC</span>
+                    </div>
+
+                    <p class="text-slate-400 text-[10px] md:text-[11px] leading-relaxed italic border-l-2 border-indigo-500/30 pl-3 font-medium">
+                        High-level engineering program. Expertise in systems hardening, threat analysis, and infrastructure protection.
+                    </p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-start md:justify-normal md:odd:flex-row-reverse group">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-[#0f172a] text-slate-500 absolute left-0 md:left-1/2 md:-translate-x-1/2 z-10">
+                    <i class="fas fa-square-root-variable text-xs"></i>
+                </div>
+
+                <div class="ml-12 md:ml-0 w-full md:w-[45%] glass p-5 md:p-6 rounded-3xl border-t-2 border-t-slate-700/50 transition-all duration-300 hover:border-t-sky-500/50 hover:translate-y-[-5px]">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2 gap-2">
+                        <span class="text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 uppercase">2019 — 2022</span>
+                        <span class="text-[10px] md:text-xs font-bold text-slate-500 italic">Graduated with Honors • GPA 3.7/4</span>
+                    </div>
+                    <h4 class="text-lg md:text-xl font-black text-white italic uppercase tracking-tight mb-1">B.Sc. Math & Computer Science</h4>
+                    <p class="text-slate-400 font-bold text-xs md:text-sm mb-4 uppercase tracking-widest">Paris Descartes University</p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="bg-white/5 text-[8px] md:text-[9px] text-white px-2 py-0.5 rounded border border-white/10 uppercase font-bold tracking-tighter">Algorithms</span>
+                        <span class="bg-white/5 text-[8px] md:text-[9px] text-white px-2 py-0.5 rounded border border-white/10 uppercase font-bold tracking-tighter">Logic</span>
+                        <span class="bg-white/5 text-[8px] md:text-[9px] text-white px-2 py-0.5 rounded border border-white/10 uppercase font-bold tracking-tighter">Crypto</span>
+                    </div>
+
+                    <p class="text-slate-500 text-[10px] md:text-[11px] leading-relaxed font-medium border-l-2 border-slate-700/50 pl-3">
+                        A fusion of analytical rigor and software development. Mastery of computer science fundamentals.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
 </section>
-<section id="experience" class="py-10">
-<h2 class="text-3xl font-black text-white">Professional Experience</h2>
-<div class="mt-6 space-y-5">
-<article class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><h3 class="font-bold text-xl">Security Analyst — I-TRACING</h3><p class="text-sky-400">May 2026 – Present · Kuala Lumpur, Malaysia</p><p class="mt-3">Multi-client SOC operations (50+ environments): detection engineering, L1–L3 investigation, incident response, threat hunting with MITRE ATT&amp;CK, Microsoft Sentinel/Defender and cloud security.</p></article>
-<article class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><h3 class="font-bold text-xl">Cybersecurity Engineer — SOC Analyst, Groupe ADP (Paris Airport)</h3><p class="text-sky-400">2025 · Paris, France</p><p class="mt-3">Defended critical airport infrastructure: SIEM/EDR monitoring, 30+ detection rules, incident coordination and security reporting.</p></article>
-<article class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><h3 class="font-bold text-xl">Cyber Research Engineer — Nagoya Institute of Technology</h3><p class="text-sky-400">2024–2025 · Nagoya, Japan</p><p class="mt-3">IDS/IPS research for distributed systems, network-traffic analysis and anomaly detection.</p></article>
-<article class="bg-slate-900 border border-slate-800 rounded-2xl p-6"><h3 class="font-bold text-xl">Pentester — APU FSeC</h3><p class="text-sky-400">2023–2024 · Kuala Lumpur, Malaysia</p><p class="mt-3">Web application penetration testing (XSS, SQLi, LFI) and remediation guidance.</p></article>
-</div></section>
-<section id="skills" class="py-10"><h2 class="text-3xl font-black text-white">Focus Areas</h2><p class="mt-5 leading-8">SOC operations · Detection engineering · Incident response · Threat hunting · Cloud security · Microsoft Sentinel &amp; Defender · SIEM / EDR / XDR · MITRE ATT&amp;CK · Python automation · Network security</p></section>
-<section id="certs" class="py-10"><h2 class="text-3xl font-black text-white">Certifications</h2><ul class="mt-5 space-y-2 list-disc list-inside"><li>Associate of ISC² — CISSP exam passed</li><li>CompTIA Security Analytics Professional (CSAP)</li><li>CompTIA CySA+</li><li>CompTIA Security+</li><li>INE eJPT</li></ul></section>
-<section class="py-10"><h2 class="text-3xl font-black text-white">Education</h2><p class="mt-5">Engineering degree / Master in Cybersecurity — EFREI Paris, graduated with honors. B.Sc. Mathematics &amp; Computer Science — Paris Cité University.</p></section>
-</main>
-<footer class="max-w-6xl mx-auto px-6 py-10 text-sm text-slate-400">© 2026 Wissam Amarehoun · <a href="https://www.linkedin.com/in/wissam-amarehoun">LinkedIn</a> · <a href="https://github.com/wissam-amarehoun">GitHub</a></footer>
-</body></html>
+
+
+    <section id="projects" class="pt-24 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter">
+            <span class="h-1 w-8 bg-sky-500"></span>Technical Projects
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="glass rounded-3xl overflow-hidden card-hover group" onclick="openModal('modalMasterProj')">
+                <div class="h-52 bg-slate-800 relative overflow-hidden">
+                    <img src="master.jpg" alt="SME Cyber Infrastructure" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent text-slate-900 uppercase"></div>
+                    <div class="absolute top-4 right-4 bg-sky-500 text-[10px] font-black px-3 py-1 rounded-full uppercase">Master Project</div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-xl font-black text-white mb-3 uppercase italic tracking-tight">SME Cyber Infrastructure</h4>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Securing an entire corporate network: AD, DNS, SIEM, and PKI deployment on a cloud-hosted environment.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Infrastructure</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">SIEM</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Security</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass rounded-3xl overflow-hidden card-hover group" onclick="openModal('modalMastercamp')">
+                <div class="h-52 bg-slate-800 relative overflow-hidden">
+                    <img src="accesscontrol.jpg" alt="RBAC Access Control" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4 bg-indigo-500 text-[10px] font-black px-3 py-1 rounded-full text-white uppercase">Mastercamp</div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-xl font-black text-white mb-3 uppercase italic tracking-tight">RBAC Access Control</h4>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Implementation of a full Role-Based Access Control (RBAC) system with a custom web interface.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">IAM</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">PHP/SQL</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Security</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass rounded-3xl overflow-hidden card-hover group" onclick="openModal('modalAI')">
+                <div class="h-52 bg-slate-800 relative overflow-hidden">
+                    <img src="iadev.jpg" alt="AI Adversarial Game" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent text-white uppercase"></div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-xl font-black text-white mb-3 uppercase italic tracking-tight">AI Adversarial Game</h4>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Developing an AI opponent with 3 levels of difficulty using Python algorithms.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Python</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">AI</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Algorithms</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass rounded-3xl overflow-hidden card-hover group" onclick="openModal('modalDB')">
+                <div class="h-52 bg-slate-800 relative overflow-hidden">
+                    <img src="rdbms.jpg" alt="Custom RDBMS Engine" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent text-white uppercase"></div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-xl font-black text-white mb-3 uppercase italic tracking-tight">Custom RDBMS Engine</h4>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Designing and implementing a Relational Database Management System from scratch in Java.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Java</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">DBMS</span>
+                        <span class="text-[9px] skill-tag px-2 py-1 rounded font-bold uppercase">Software Eng</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="skills" class="pt-16 pb-12 bg-slate-900/50 px-6">
+    <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter">
+            <span class="h-1 w-8 bg-sky-500"></span>Technical Arsenal
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-sky-500/50">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center">
+                        <i class="fas fa-shield-halved text-sky-400"></i>
+                    </div>
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Defensive Ops & SOC</h4>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Splunk</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">LogPoint</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Azure Sentinel</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">ELK Stack</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">TEHTRIS EDR</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">SentinelOne</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">SOC L1/L2/L3</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Threat Hunting</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Incident Response</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-red-500/50">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-lg bg-red-500/10 flex items-center justify-center">
+                        <i class="fas fa-user-secret text-red-400"></i>
+                    </div>
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Offensive & Network</h4>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Pentesting</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Metasploit</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Burp Suite</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Nmap</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Nessus</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Wireshark</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">IDS/IPS</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Firewalls (pfSense)</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">VPN (IPsec/OpenVPN)</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">WAF</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-emerald-500/50">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+                        <i class="fas fa-code text-emerald-400"></i>
+                    </div>
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Engineering & Dev</h4>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Python</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Bash</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">C / Java</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">HTML/CSS/JS</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">PHP / SQL</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Docker</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Distributed Systems</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Cloud Computing</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">API Security</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-purple-500/50">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
+                        <i class="fas fa-file-shield text-purple-400"></i>
+                    </div>
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Standards & GRC</h4>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">MITRE ATT&CK</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">ISO 27001</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">RGPD / GDPR</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">NIST CSF</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Cyber Kill Chain</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">OWASP</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">CERT-FR</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-amber-500/50">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center">
+                        <i class="fas fa-server text-amber-400"></i>
+                    </div>
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Infra & Identity</h4>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Active Directory</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">IAM / RBAC</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">PKI / DNS</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Windows Server</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Kali / Ubuntu</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">VMware</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Office 365</span>
+                    <span class="skill-tag px-3 py-1 rounded text-[10px] font-bold">Cryptography</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-pink-500/50 flex flex-col justify-center items-center text-center">
+                <div class="mb-4">
+                    <i class="fas fa-microchip text-4xl text-white/20"></i>
+                </div>
+                <h4 class="text-white font-black uppercase italic tracking-widest text-sm mb-2">Continuously Evolving</h4>
+                <p class="text-slate-400 text-[10px] leading-relaxed italic">
+                    Mastering Advanced SOC Operations, <br> 
+                    Proactive Threat Hunting & AI-Driven Detection.
+                </p>
+            </div>
+
+        </div>
+    </div>
+    </section>
+
+
+     <section id="languages" class="pt-16 pb-12 bg-slate-900/50 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter">
+            <span class="h-1 w-8 bg-sky-500"></span>Languages & Communication
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-sky-500/50">
+                <div class="flex justify-between items-center mb-4">
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">French</h4>
+                    <span class="text-sky-400 text-[10px] font-black uppercase">Native</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-sky-500 w-[100%] rounded-full shadow-[0_0_10px_rgba(56,189,248,0.4)]"></div>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-indigo-500/50">
+                <div class="flex justify-between items-center mb-4">
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">English</h4>
+                    <span class="text-indigo-400 text-[10px] font-black uppercase">Advanced</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-indigo-500 w-[85%] rounded-full shadow-[0_0_10px_rgba(129,140,248,0.4)]"></div>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-emerald-500/50">
+                <div class="flex justify-between items-center mb-4">
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Arabic</h4>
+                    <span class="text-emerald-400 text-[10px] font-black uppercase">Intermediate</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-emerald-500 w-[65%] rounded-full shadow-[0_0_10px_rgba(16,185,129,0.4)]"></div>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-amber-500/50">
+                <div class="flex justify-between items-center mb-4">
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Spanish</h4>
+                    <span class="text-amber-400 text-[10px] font-black uppercase">Intermediate</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-amber-500 w-[60%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.4)]"></div>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border-t-2 border-t-rose-500/50">
+                <div class="flex justify-between items-center mb-4">
+                    <h4 class="text-white font-black uppercase italic tracking-widest text-sm">Japanese</h4>
+                    <span class="text-rose-400 text-[10px] font-black uppercase">Elementary</span>
+                </div>
+                <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-rose-500 w-[30%] rounded-full shadow-[0_0_10px_rgba(244,63,94,0.4)]"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+    <section id="certs" class="pt-16 pb-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-black mb-12 flex items-center gap-4 italic uppercase tracking-tighter"><span class="h-1 w-8 bg-sky-500"></span>Certifications</h3>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+                
+                <div class="glass p-4 rounded-2xl flex flex-col justify-between card-hover" onclick="openCertModal('ejpt.png', 'eJPT v2')">
+                    <div class="h-32 bg-slate-800/50 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5 relative">
+                        <img src="ejpt.png" alt="eJPT" class="w-full h-full object-contain p-3 z-10" onerror="this.style.display='none'">
+                        <i class="fas fa-medal text-3xl text-slate-700 absolute"></i> 
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-sky-400 text-center">eJPT v2</p>
+                </div>
+
+                <div class="glass p-4 rounded-2xl border border-sky-500/20 flex flex-col justify-between card-hover" onclick="openCertModal('securityplus.png', 'CompTIA Security+')">
+                    <div class="h-32 bg-slate-800/50 rounded-lg mb-4 flex items-center justify-center overflow-hidden relative">
+                        <img src="securityplus.png" alt="Sec+" class="w-full h-full object-contain p-3 z-10" onerror="this.style.display='none'">
+                        <i class="fas fa-certificate text-3xl text-slate-700 absolute"></i>
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-sky-400 text-center">Security+</p>
+                </div>
+
+                <div class="glass p-4 rounded-2xl flex flex-col justify-between">
+                    <div class="h-32 flex items-center justify-center text-slate-600 bg-slate-800/30 rounded-lg mb-4">
+                        <div class="text-center">
+                            <i class="fas fa-graduation-cap text-4xl mb-1 text-white/20"></i>
+                            <p class="text-xl font-black text-white italic">860</p>
+                        </div>
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-white text-center">TOEIC</p>
+                </div>
+
+                <div class="glass p-4 rounded-2xl border border-sky-500/20 flex flex-col justify-between card-hover" onclick="openCertModal('cysaplus.png', 'CompTIA CySA+')">
+                    <div class="h-32 bg-slate-800/50 rounded-lg mb-4 flex items-center justify-center overflow-hidden relative">
+                        <img src="cysaplus.png" alt="CySA+" class="w-full h-full object-contain p-3 z-10" onerror="this.style.display='none'">
+                        <i class="fas fa-user-shield text-3xl text-slate-700 absolute"></i>
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-sky-400 text-center">CySA+</p>
+                </div>
+
+                <div class="glass p-4 rounded-2xl flex flex-col justify-between card-hover" onclick="openCertModal('moocanssi.png', 'ANSSI MOOC')">
+                    <div class="h-32 bg-slate-800/50 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5 relative">
+                        <img src="moocanssi.png" alt="ANSSI" class="w-full h-full object-contain p-3 z-10" onerror="this.style.display='none'">
+                        <i class="fas fa-award text-3xl text-slate-700 absolute"></i>
+                    </div>
+                    <p class="text-[10px] font-black uppercase text-white text-center">ANSSI MOOC</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="expADP" class="hidden fixed inset-0 bg-slate-950/95 z-[100] flex items-center justify-center p-4" onclick="closeModal('expADP')">
+    <div class="glass max-w-4xl w-full max-h-[90vh] overflow-y-auto rounded-[2rem] p-8 md:p-12 modal-content" onclick="event.stopPropagation()">
+        
+        <div class="flex justify-between items-start mb-10 border-b border-white/10 pb-6">
+            <div>
+                <span class="text-sky-400 font-black text-xs uppercase tracking-[0.2em]">Experience / France (Paris Airport)</span>
+                <h2 class="text-3xl md:text-4xl font-black text-white italic uppercase mt-2">SOC Analyst @ Groupe ADP</h2>
+            </div>
+            <button onclick="closeModal('expADP')" class="text-slate-400 hover:text-sky-400 transition-colors">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+
+        <div class="space-y-10">
+            
+            <div>
+                <h4 class="text-sky-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-shield-halved"></i> SOC Operations & Incident Response
+                </h4>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Performed SOC L1–L3 activities: monitoring, triage, and deep-dive investigations.</li>
+                        <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Investigated EDR alerts (TEHTRIS), correlating endpoint telemetry with SIEM data.</li>
+                        <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Conducted proactive threat hunting using MITRE ATT&CK & OSINT (VirusTotal).</li>
+                    </ul>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Performed behavioral log analysis to identify anomalous activities & emerging threats.</li>
+                        <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Managed incidents end-to-end, coordinating with IT and Security teams.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white/5 rounded-2xl p-6 border border-white/5">
+                <h4 class="text-sky-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-microchip"></i> Detection Engineering & SIEM
+                </h4>
+                <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-300">
+                    <div class="space-y-3">
+                        <p class="font-semibold text-white text-xs uppercase">Custom Content Development:</p>
+                        <p>Designed detection alerts for Windows, Linux, AD, Antivirus, and NAS log sources.</p>
+                        <p>Optimized LogPoint queries and tuned rules to significantly reduce false positives.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="font-semibold text-white text-xs uppercase">Data Normalization:</p>
+                        <p>Improved correlation quality through log source normalization and improvement initiatives.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-sky-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-chart-line"></i> Reporting & Automation
+                </h4>
+                <ul class="grid md:grid-cols-2 gap-x-10 gap-y-3 text-sm text-slate-300">
+                    <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Automated reporting using reusable search templates for investigations.</li>
+                    <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Built dashboards to visualize security events and operational metrics.</li>
+                    <li class="flex gap-3"><span class="text-sky-500 font-bold">•</span> Delivered incident summaries and remediation advice to supervisors.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        <div id="expJapan" class="hidden fixed inset-0 bg-slate-950/95 z-[100] flex items-center justify-center p-4" onclick="closeModal('expJapan')">
+    <div class="glass max-w-4xl w-full max-h-[90vh] overflow-y-auto rounded-[2rem] p-8 md:p-12 modal-content" onclick="event.stopPropagation()">
+        
+        <div class="flex justify-between items-start mb-10 border-b border-white/10 pb-6">
+            <div>
+                <span class="text-indigo-400 font-black text-xs uppercase tracking-[0.2em]">Research & Development / Japan (Nagoya)</span>
+                <h2 class="text-3xl md:text-4xl font-black text-white italic uppercase mt-2 leading-none">Cyber Research Engineer @ NITech</h2>
+            </div>
+            <button onclick="closeModal('expJapan')" class="text-slate-400 hover:text-sky-400 transition-colors">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+
+        <div class="mb-10 p-6 bg-indigo-500/5 border border-indigo-500/10 rounded-2xl">
+            <p class="text-indigo-300 font-medium italic text-sm md:text-base leading-relaxed">
+                "Designed and developed a custom IDS/IPS for distributed systems, integrating real-time traffic analysis and automated incident response."
+            </p>
+        </div>
+
+        <div class="space-y-10">
+            
+            <div>
+                <h4 class="text-indigo-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-code"></i> IDS/IPS Engineering
+                </h4>
+                <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-300">
+                    <ul class="space-y-4">
+                        <li class="flex gap-3 align-top"><span class="text-indigo-500 font-bold">•</span> <span>Architected a custom detection engine using <strong>Python</strong> and <strong>Tshark / Wireshark</strong>.</span></li>
+                        <li class="flex gap-3 align-top"><span class="text-indigo-500 font-bold">•</span> <span>Real-time network traffic analysis to identify scanning and brute-force attacks.</span></li>
+                    </ul>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3 align-top"><span class="text-indigo-500 font-bold">•</span> <span>Reliability Optimization: Drastically reduced false positives through behavioral threshold tuning.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white/5 rounded-2xl p-6 border border-white/5">
+                <h4 class="text-indigo-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-bolt"></i> Automated Defense & Forensics
+                </h4>
+                <div class="grid md:grid-cols-2 gap-8 text-sm text-slate-300">
+                    <div class="space-y-3">
+                        <p class="font-semibold text-white text-[10px] uppercase tracking-wider">Active Mitigation:</p>
+                        <p class="leading-relaxed">Implemented automated malicious IP blocking, offender banning, and administrator alerts based on critical thresholds.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="font-semibold text-white text-[10px] uppercase tracking-wider">Forensic Tracking:</p>
+                        <p class="leading-relaxed">Automated generation of detailed logs and PCAP files for post-mortem forensic analysis and incident tracking.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-indigo-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-microscope"></i> Research Validation
+                </h4>
+                <div class="grid md:grid-cols-2 gap-x-10 gap-y-4 text-sm text-slate-300">
+                    <ul class="space-y-3">
+                        <li class="flex gap-3 align-top"><span class="text-indigo-500 font-bold">•</span> <span>Conducted extensive stress testing to validate system effectiveness and rapid response.</span></li>
+                    </ul>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3 align-top"><span class="text-indigo-500 font-bold">•</span> <span>Delivered technical documentation and presented results to the research laboratory.</span></li>
+                        <li class="mt-2 flex items-center">
+                            <span class="bg-indigo-500/20 text-indigo-400 text-[10px] px-3 py-1 rounded-full font-black uppercase tracking-tighter border border-indigo-500/30">
+                                <i class="fas fa-check-circle mr-1"></i> Validated by Academic Supervisor
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        <div id="expMalaysia" class="hidden fixed inset-0 bg-slate-950/95 z-[100] flex items-center justify-center p-4" onclick="closeModal('expMalaysia')">
+    <div class="glass max-w-4xl w-full max-h-[90vh] overflow-y-auto rounded-[2rem] p-8 md:p-12 modal-content" onclick="event.stopPropagation()">
+        
+        <div class="flex justify-between items-start mb-10 border-b border-white/10 pb-6">
+            <div>
+                <span class="text-purple-400 font-black text-xs uppercase tracking-[0.2em]">Offensive Security / Malaysia (Kuala Lumpur)</span>
+                <h2 class="text-3xl md:text-4xl font-black text-white italic uppercase mt-2 leading-none">Pentester @ APU FSeC</h2>
+            </div>
+            <button onclick="closeModal('expMalaysia')" class="text-slate-400 hover:text-purple-400 transition-colors">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+
+        <div class="mb-10 p-6 bg-purple-500/5 border border-purple-500/10 rounded-2xl">
+            <p class="text-purple-300 font-medium italic text-sm md:text-base leading-relaxed">
+                "Conducted full-cycle penetration testing engagements for corporate clients, identifying critical vulnerabilities and delivering strategic security remediation roadmaps."
+            </p>
+        </div>
+
+        <div class="space-y-10">
+            
+            <div>
+                <h4 class="text-purple-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-bug"></i> Vulnerability Assessment & Exploitation
+                </h4>
+                <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-300">
+                    <ul class="space-y-4">
+                        <li class="flex gap-3 align-top"><span class="text-purple-500 font-bold">•</span> <span>Exploited critical web flaws including <strong>XSS, SQL Injection, LFI,</strong> and <strong>Directory Traversal</strong>.</span></li>
+                        <li class="flex gap-3 align-top"><span class="text-purple-500 font-bold">•</span> <span>Assessed application attack surfaces to evaluate clients' overall security posture.</span></li>
+                    </ul>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3 align-top"><span class="text-purple-500 font-bold">•</span> <span>Systematic identification of misconfigurations and logic flaws in web environments.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white/5 rounded-2xl p-6 border border-white/5">
+                <h4 class="text-purple-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-tools"></i> Offensive Toolkit
+                </h4>
+                <div class="grid md:grid-cols-2 gap-8 text-sm text-slate-300">
+                    <div class="space-y-3 border-l-2 border-purple-500/30 pl-4">
+                        <p class="font-semibold text-white text-[10px] uppercase tracking-wider">Analysis & Proxy:</p>
+                        <p class="leading-relaxed">Advanced use of <strong>Burp Suite</strong> for traffic manipulation and <strong>Wireshark</strong> for deep packet inspection.</p>
+                    </div>
+                    <div class="space-y-3 border-l-2 border-purple-500/30 pl-4">
+                        <p class="font-semibold text-white text-[10px] uppercase tracking-wider">Recon & Intel:</p>
+                        <p class="leading-relaxed">Leveraged <strong>Maltego</strong> and <strong>Nmap</strong> for reconnaissance and mapping complex attack surfaces.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-purple-400 font-bold text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <i class="fas fa-file-contract"></i> Reporting & Remediation
+                </h4>
+                <div class="grid md:grid-cols-2 gap-x-10 gap-y-4 text-sm text-slate-300">
+                    <ul class="space-y-3">
+                        <li class="flex gap-3 align-top"><span class="text-purple-500 font-bold">•</span> <span>Produced comprehensive technical reports outlining critical findings and risk impact.</span></li>
+                    </ul>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3 align-top"><span class="text-purple-500 font-bold">•</span> <span>Collaborated with technical teams to implement robust remediation and mitigation measures.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+     
+    <div id="modalMasterProj" class="hidden fixed inset-0 bg-slate-950/95 z-[150] flex items-center justify-center p-4" onclick="closeModal('modalMasterProj')">
+    <div class="glass max-w-2xl w-full rounded-3xl p-8 md:p-12 overflow-y-auto max-h-[90vh]" onclick="event.stopPropagation()">
+        <h2 class="text-3xl font-black text-white italic uppercase mb-4 text-sky-400">Cybersecurity Infrastructure</h2>
+        <p class="text-slate-300 mb-8 leading-relaxed">In this master project, we designed and secured the entire network infrastructure for an SME. Working in teams of eight, we developed a complex environment including:</p>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-slate-400 mb-8">
+            <li class="flex items-center gap-2"><i class="fas fa-check text-sky-500"></i> Active Directory & DNS</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-sky-500"></i> SIEM & Log Management</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-sky-500"></i> PKI Implementation</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-sky-500"></i> Backup & EDR Config</li>
+        </ul>
+        <div class="border-t border-white/10 pt-6">
+            <p class="text-[10px] font-black uppercase text-sky-500 mb-2">Tech Stack</p>
+            <p class="text-sm text-slate-400 italic">Windows Server, Linux (Ubuntu/Debian), VMware, Proxy, EDR Solutions.</p>
+        </div>
+    </div>
+    </div>
+
+    <div id="modalMastercamp" class="hidden fixed inset-0 bg-slate-950/95 z-[150] flex items-center justify-center p-4" onclick="closeModal('modalMastercamp')">
+    <div class="glass max-w-2xl w-full rounded-3xl p-8 md:p-12" onclick="event.stopPropagation()">
+        <h2 class="text-3xl font-black text-white italic uppercase mb-4 text-indigo-400">Mastercamp: Access Control</h2>
+        <p class="text-slate-300 mb-8 leading-relaxed">Development of a secure application focusing on identity management. Implementation of a Role-Based Access Control (RBAC) system to manage user permissions dynamically and securely.</p>
+        <div class="grid grid-cols-2 gap-6 text-center border-t border-white/10 pt-8">
+            <div><p class="text-white font-bold">Languages</p><p class="text-sm text-slate-400 italic">PHP, HTML, CSS, JS</p></div>
+            <div><p class="text-white font-bold">Database</p><p class="text-sm text-slate-400 italic">MySQL</p></div>
+        </div>
+    </div>
+    </div>
+
+    <div id="modalAI" class="hidden fixed inset-0 bg-slate-950/95 z-[150] flex items-center justify-center p-4" onclick="closeModal('modalAI')">
+    <div class="glass max-w-2xl w-full rounded-3xl p-8 md:p-12" onclick="event.stopPropagation()">
+        <h2 class="text-3xl font-black text-white italic uppercase mb-4 text-emerald-400">AI Game Development</h2>
+        <p class="text-slate-300 mb-8 leading-relaxed">Programming a game where a human player must be able to play against an artificial player (an AI). Features include multiple difficulty algorithms and real-time decision making.</p>
+        <div class="bg-emerald-500/10 p-4 rounded-xl border border-emerald-500/20 text-sm text-emerald-400">
+            <strong>Challenge:</strong> Balanced difficulty levels using heuristic search algorithms.
+        </div>
+    </div>
+    </div>
+
+    <div id="modalDB" class="hidden fixed inset-0 bg-slate-950/95 z-[150] flex items-center justify-center p-4" onclick="closeModal('modalDB')">
+    <div class="glass max-w-2xl w-full rounded-3xl p-8 md:p-12" onclick="event.stopPropagation()">
+        <h2 class="text-3xl font-black text-white italic uppercase mb-4 text-amber-400">Advanced RDBMS Engine</h2>
+        <p class="text-slate-300 mb-8 leading-relaxed">Designing and implementing a Relational Database Management System (RDBMS) from the ground up. Focusing on data storage efficiency, indexing, and SQL-like query processing.</p>
+        <div class="border-l-4 border-amber-500 pl-4 py-2">
+            <p class="text-white font-bold uppercase text-xs">Primary Tech</p>
+            <p class="text-sm text-slate-400">Java Standard Edition, Data Structures, I/O Streams.</p>
+        </div>
+    </div>
+    </div>
+
+    <div id="certModal" class="hidden fixed inset-0 bg-slate-950/90 z-[200] flex items-center justify-center p-4" onclick="closeModal('certModal')">
+        <div class="relative max-w-2xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+            <button onclick="closeModal('certModal')" class="absolute -top-12 right-0 text-white text-4xl hover:text-sky-400">&times;</button>
+            <img id="modalImg" src="" class="w-full h-auto rounded-xl shadow-2xl border border-white/10">
+            <p id="modalTitle" class="mt-6 text-sky-400 font-black uppercase tracking-[0.3em] italic text-center"></p>
+        </div>
+    </div>
+
+    <footer class="py-20 text-center text-slate-600 text-[10px] uppercase font-black tracking-widest">
+        <p>© 2026 Wissam Amarehoun | Secure Engineering Portfolio</p>
+    </footer>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function openCertModal(imgSrc, title) {
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('modalTitle').innerText = title;
+            openModal('certModal');
+        }
+    </script>
+</body>
+</html>
