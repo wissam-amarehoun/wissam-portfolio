@@ -493,7 +493,7 @@
                     <p class="text-[10px] font-black uppercase text-sky-400 text-center">Security+</p>
                 </div>
 
-                <div class="glass p-4 rounded-2xl flex flex-col justify-between">
+                <div class="glass p-4 rounded-2xl card-hover flex flex-col justify-between" onclick="openCertModal('https://images.credly.com/size/340x340/images/701db568-0aec-461e-8857-d7ac313e0062/image.png', 'Associate of ISC2')">
                     <div class="h-32 bg-slate-800/50 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5 relative">
                         <div class="w-full h-full">
                              
@@ -785,7 +785,7 @@
     <div id="certModal" class="hidden fixed inset-0 bg-slate-950/90 z-[200] flex items-center justify-center p-4" onclick="closeModal('certModal')">
         <div class="relative max-w-2xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
             <button onclick="closeModal('certModal')" class="absolute -top-12 right-0 text-white text-4xl hover:text-sky-400">&times;</button>
-            <img id="modalImg" src="" class="w-full h-auto rounded-xl shadow-2xl border border-white/10">
+            <img id="modalImg" src="" class="w-full h-auto rounded-xl shadow-2xl border border-white/10 bg-white">
             <p id="modalTitle" class="mt-6 text-sky-400 font-black uppercase tracking-[0.3em] italic text-center"></p>
         </div>
     </div>
